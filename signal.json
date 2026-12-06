@@ -1,7 +1,7 @@
 {
   "series": "NASDAQ100",
   "last_observation_date": "2026-12-04",
-  "last_close": 26895.387,
+  "last_close": 26895.391,
   "sma200": 28161.829,
   "deviation_from_sma200_pct": -4.497,
   "volatility40_annual_pct": 37.226,
@@ -26,10 +26,10 @@
     "fred: ReadTimeout: HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=18)",
     "akshare: AttributeError: index_us_stock_sina 已在 1.20.45 更名为 index_us_daily_sina，请改用 ak.index_us_daily_sina；参数与返回的列也可能有调整，用 ak.interface_info(\"ind"
   ],
-  "age_calendar_days": 1,
+  "age_calendar_days": 2,
   "stale": false,
   "trade_status": "RESEARCH_SIGNAL_ONLY",
-  "generated_at_utc": "2026-12-05T04:39:27+00:00",
+  "generated_at_utc": "2026-12-06T04:13:37+00:00",
   "public_data_only": true,
   "not_financial_advice": true
 }
