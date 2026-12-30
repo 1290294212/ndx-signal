@@ -1,12 +1,12 @@
 {
   "series": "NASDAQ100",
-  "last_observation_date": "2026-12-28",
-  "last_close": 27924.635,
-  "sma200": 28315.639,
-  "deviation_from_sma200_pct": -1.381,
-  "volatility40_annual_pct": 39.268,
+  "last_observation_date": "2026-12-29",
+  "last_close": 27755.77,
+  "sma200": 28332.514,
+  "deviation_from_sma200_pct": -2.036,
+  "volatility40_annual_pct": 38.331,
   "trend_state": "down",
-  "preview_target_pct": 8.913,
+  "preview_target_pct": 9.131,
   "most_recent_weekly_decision": {
     "date": "2026-12-24",
     "raw_weight": 0.088839,
@@ -29,7 +29,7 @@
   "age_calendar_days": 1,
   "stale": false,
   "trade_status": "RESEARCH_SIGNAL_ONLY",
-  "generated_at_utc": "2026-12-29T04:49:50+00:00",
+  "generated_at_utc": "2026-12-30T03:40:37+00:00",
   "public_data_only": true,
   "not_financial_advice": true
 }
